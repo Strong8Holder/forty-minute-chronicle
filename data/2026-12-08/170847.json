@@ -1,0 +1,15 @@
+{
+  "ts_utc": "2026-12-08T17:08:47.558273+00:00",
+  "unix": 1796749727,
+  "iso_week": 50,
+  "day_of_year": 342,
+  "zones": {
+    "kyiv": "2026-12-08T19:08:47.558273+02:00",
+    "new_york": "2026-12-08T12:08:47.558273-05:00"
+  },
+  "bucket40": 0,
+  "note": "tick",
+  "checksum": "aa7bd59092f5",
+  "source": "chrono-beat-logger/stdlib",
+  "repo_hint": "unique-format-v2"
+}
